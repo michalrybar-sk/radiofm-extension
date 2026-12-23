@@ -12,6 +12,10 @@ Rozšírenie pre prehliadač Opera a Chrome, ktoré ti umožňuje počúvať [R�
 - Zobrazenie názvu aktuálne hranej skladby v reálnom čase (ICY metadata)
 - História posledných 8 skladieb s časom odvysielania
 - Zobrazenie aktuálnej relácie s časom začiatku
+- Archív relácií s pauzou, posúvaním a zapamätanou pozíciou
+- Samostatné spúšťanie živého vysielania a archívu
+- Prehrávanie cez Chromecast a reproduktory s Google Cast
+- Webkamera zo štúdia (obrázky z dvoch kamier, obnova každých 30 sekúnd)
 - Ovládanie hlasitosti a stlmenie zvuku
 - Podpora Media Session API – názov skladby a logo v systémových notifikáciách
 - Automatický fallback: najprv stream 256 kbps, pri nedostupnosti prepne na 128 kbps
@@ -21,7 +25,7 @@ Rozšírenie pre prehliadač Opera a Chrome, ktoré ti umožňuje počúvať [R�
 
 ### Z obchodu
 - [Opera Add-ons](https://addons.opera.com) *(čoskoro)*
-- [Chrome Web Store](https://chrome.google.com/webstore) *(čoskoro)*
+- [Chrome Web Store](https://chromewebstore.google.com/detail/ohgcjdgnjcgcinofgopmjlhjokakapmc)
 
 ### Manuálna inštalácia
 1. Stiahni ZIP zo záložky [Releases](../../releases)
@@ -36,6 +40,10 @@ Rozšírenie pre prehliadač Opera a Chrome, ktoré ti umožňuje počúvať [R�
 - Offscreen Document API (prehrávanie audia na pozadí)
 - ICY metadata (real-time názov skladby)
 - Media Session API (systémové notifikácie)
+
+## Ochrana súkromia
+
+Rozšírenie nezbiera osobné údaje. Podrobnosti: [privacy-policy.md](privacy-policy.md)
 
 ## Licencia
 

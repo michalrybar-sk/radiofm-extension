@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "Rádio FM Player",
-  "version": "3.0.0",
-  "description": "Prehrávač online streamu Rádio FM s názvom skladby",
+  "name": "Rádio_FM Player",
+  "version": "3.3.0",
+  "description": "Počúvajte Rádio_FM priamo z prehliadača. Aktuálna skladba, playlist, archív relácií a prehrávanie cez Chromecast.",
+  "minimum_chrome_version": "116",
   "icons": {
     "16": "icons/icon16.png",
     "32": "icons/icon32.png",
@@ -16,7 +17,7 @@
       "32": "icons/icon32.png",
       "48": "icons/icon48.png"
     },
-    "default_title": "Rádio FM"
+    "default_title": "Rádio_FM"
   },
   "background": {
     "service_worker": "background.js"
@@ -28,6 +29,7 @@
   "host_permissions": [
     "http://live.stvr.sk/*",
     "https://icecast.stv.livebox.sk/*",
-    "https://fm.stvr.sk/*"
+    "https://fm.stvr.sk/*",
+    "https://api.stvr.sk/*"
   ]
 }
